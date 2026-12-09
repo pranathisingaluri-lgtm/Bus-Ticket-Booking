@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5001/api";
+const API = import.meta.env.VITE_API_URL || "https://bus-ticket-booking-zg5t.onrender.com/api";
 
 export default function App() {
   const [user, setUser] = useState(null);
